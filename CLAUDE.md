@@ -196,8 +196,8 @@ Four live channels, 24/7, from Arvada CO:
 | ITTY Europe| http://internet-tty.net:8040/EUROPE      | 50    | Mark 1275 Hz / Space 1445 Hz |
 | AUTOSTART  | http://internet-tty.net:8030/AUTOSTART   | 45.45 | 170 Hz LSB |
 
-RTTYMailer v21.0 download:
-downloads/RTTYMailer-Setup-21.0.exe (self-hosted; was previously at www.rtty.com/itty/)
+RTTYMailer v21.1 download:
+downloads/RTTYMailer-Setup-21.1.exe (self-hosted, published 2026-11-22; the 21.0 file stays in downloads/, unlinked; was previously at www.rtty.com/itty/)
 
 ---
 
@@ -246,7 +246,7 @@ Spelling: Hutchison (one N). Always "George Hutchison", never "Hutchinson".
 ### Medium priority
 - [x] RTTYApp download link — self-hosted at downloads/RTTYApp-Setup-21.0.exe (v21.0; renamed
       from "RTTYApp2022" and switched from .zip to an Inno Setup .exe installer)
-- [x] RTTYMailer — self-hosted at downloads/RTTYMailer-Setup-21.0.exe (v21.0; switched from
+- [x] RTTYMailer — self-hosted at downloads/RTTYMailer-Setup-21.1.exe (v21.1 since 2026-11-22; switched from
       .zip to an Inno Setup .exe installer; moved from rtty.com originally)
 - [ ] Bill Bytheway's other BSDL software — still lost; RTTYArt itself was located and
       published July 2026 (see below), but the rest of the BSDL suite is unaccounted for
@@ -346,10 +346,10 @@ Paul liked it — it can be restored as a third line if requested.
 
 ### Software downloads — self-hosted
 Both RTTYApp and RTTYMailer are now maintained by Paul Heller W2TTY and
-hosted directly in downloads/, currently at v21.0 for both (published July 2026;
-version numbers are independent — same version today is coincidence, not policy):
+hosted directly in downloads/, RTTYApp at v21.0 (July 2026) and RTTYMailer at v21.1 (2026-11-22;
+version numbers are independent and do not track each other):
   downloads/RTTYApp-Setup-21.0.exe      — transmission engine (text → RTTY/Baudot FSK audio)
-  downloads/RTTYMailer-Setup-21.0.exe   — submission client (SMTP → any of the 4 ITTY channels)
+  downloads/RTTYMailer-Setup-21.1.exe   — submission client (SMTP → any of the 4 ITTY channels)
 Both are Inno Setup installers (replacing older Visual Studio/.zip packages), install to
 C:\RTTYApp and C:\RTTYMailer respectively (not Program Files), and are unsigned (normal
 SmartScreen warning). Do NOT relink these to www.rtty.com/itty/ — that dependency has been

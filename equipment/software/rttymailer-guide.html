@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Getting Started with RTTYMailer — RTTY.COM</title>
-  <meta name="description" content="Install and use RTTYMailer 21.0 to submit articles to any ITTY channel. Includes the required uninstall-first step for anyone upgrading from an older version.">
+  <meta name="description" content="Install and use RTTYMailer 21.1 to submit articles to any ITTY channel. Includes the required uninstall-first step for anyone upgrading from an older version.">
   <link rel="stylesheet" href="../../css/rtty.css">
   <style>
     .info-box {
@@ -248,7 +248,7 @@
         </div>
         <div class="step">
           <div class="step-num"></div>
-          <div class="step-body">Download <code>RTTYMailer-Setup-21.0.exe</code> below.</div>
+          <div class="step-body">Download <code>RTTYMailer-Setup-21.1.exe</code> below.</div>
         </div>
         <div class="step">
           <div class="step-num"></div>
@@ -472,7 +472,8 @@ MyShack;192.168.1.50;593;</div>
           and your messages. (Coming <em>from</em> a pre-21.0 version, uninstall the old
           one first &mdash; &sect;2.)
         </p>
-        <p><strong>What changed:</strong> version 21.0 also carries forward several years of fixes that were completed but never published, including <code>servers_additional.ini</code> support and a fix for messages being silently truncated mid-transmission &mdash; so anyone upgrading from the site&rsquo;s previous v16 is getting more than the 21.0 work alone.</p>
+        <p><strong>What changed in 21.1:</strong> lines that begin with a period now arrive intact. Mail standards require the sending program to add an extra period to any line that begins with one, and the receiving end removes it again; earlier versions did not, so since the internet-tty.net gateway moved behind a standard mail relay a line starting with a single period lost that period. In pictures this shifted rows one column to the left or erased a dotted left border. A line consisting of nothing but a period is now sent the standard way too, instead of having a space added to it. This works together with a matching update on the ITTY channels. Overstrike lines are sent exactly as before.</p>
+        <p><strong>Earlier:</strong> version 21.0 also carries forward several years of fixes that were completed but never published, including <code>servers_additional.ini</code> support and a fix for messages being silently truncated mid-transmission &mdash; so anyone upgrading from the site&rsquo;s previous v16 is getting more than the 21.0 work alone.</p>
         <p>
           <strong>Community &amp; help:</strong> the <strong>GreenKeys</strong> teletype
           mailing list
@@ -491,14 +492,14 @@ MyShack;192.168.1.50;593;</div>
       <div class="sb-box">
         <div class="sb-hed">Download</div>
         <div class="sb-note">
-          RTTYMailer v21.0 &mdash; Windows, free.
+          RTTYMailer v21.1 &mdash; Windows, free.
           <div class="warn-box" style="margin:10px 0;padding:10px 12px;font-size:12.5px;line-height:1.6">
             <span class="warn-label" style="font-size:9.5px;margin-bottom:4px">Upgrading?</span>
             Uninstall any older RTTYMailer first &mdash; see &sect;2.
           </div>
-          <a href="../../downloads/RTTYMailer-Setup-21.0.exe"
+          <a href="../../downloads/RTTYMailer-Setup-21.1.exe"
              class="btn" style="display:block;text-align:center;font-size:10px">
-            &#9660; Download RTTYMailer v21.0
+            &#9660; Download RTTYMailer v21.1
           </a>
         </div>
       </div>
