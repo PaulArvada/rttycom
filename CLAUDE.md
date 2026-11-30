@@ -112,7 +112,8 @@ rttycom/
 ├── resources.html
 ├── community.html
 ├── videos.html                   ← Videos page (in main nav between Resources and Community)
-└── links.html
+├── links.html
+└── contact.html                  ← Contact page (last item in main nav, after Links)
 ```
 
 ### Manual steps required after every unzip
@@ -124,7 +125,7 @@ rttycom/
 
 ## Navigation Structure
 
-All 10 nav items link to real pages:
+All 11 nav items link to real pages:
 Home → index.html
 History → history.html
 RTTY Art → gallery.html
@@ -135,6 +136,7 @@ Resources → resources.html
 Videos → videos.html
 Community → community.html
 Links → links.html
+Contact → contact.html
 
 The `active` class on `.site-nav a` highlights the current page in red.
 
@@ -380,6 +382,32 @@ specifically so wide unwrapped content (`.code-block`, `.flow-box`, `white-space
 scrolls internally via its own `overflow-x:auto` instead of stretching the whole grid past
 the 900px frame and pushing the sidebar out past page-wrap's border. Don't remove that
 min-width:0 rule.
+
+### Contact — always route to contact.html
+contact.html is the one place visitors are told to contact W2TTY. Any "suggest a link",
+"submit a video", "have a copy of X?" note should link to the Contact page
+(`contact.html`, or `../contact.html` etc. from sub-folders), not to the GreenKeys
+list or internet-tty.net. Older pages said "contact W2TTY via the GreenKeys list"
+from before contact.html existed; those were all replaced in November 2026.
+
+The email address on contact.html is assembled by a small inline script (split
+user/host arrays) so it never appears as a plain string in the HTML, which keeps it
+out of the reach of simple address-harvesting scrapers. Keep it that way: don't write
+the address out in plain text in any page or in this file.
+
+### Links to internet-tty.net (the ITTY site) — keep them minimal
+internet-tty.net is Paul's own ITTY site, self-hosted on paulspc at his house
+(source: `shack/itty/internet-tty.net`). It is dynamic (PHP + MySQL on every request),
+unlike this static GitHub Pages site. To keep traffic sent from RTTY.COM to its lightest
+pages, RTTY.COM links only to:
+- `https://internet-tty.net` (home page): from itty.html (after "How to Listen") and
+  links.html (first entry under Related Services)
+- `https://internet-tty.net/europe.php` ("How EUROPE works"): from the EUROPE card
+  in itty.html
+Do NOT link directly to its stats page, listener maps, or other database-heavy pages; the
+home page already links to them. Never link to `/RTTYArtViewer/`, which has been LAN/VPN only
+since 2026-11-18. Ask Paul before adding any new internet-tty.net link. (The `:80x0`
+stream URLs are separate and unaffected.)
 
 ### videos.html
 Added May 2026. Now in main nav (between Resources and Community). Four sections:
